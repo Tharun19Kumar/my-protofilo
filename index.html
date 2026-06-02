@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sriram Venkata Tharun Kumar | UI/UX Design Portfolio</title>
+  <meta name="description" content="Portfolio of Sriram Venkata Tharun Kumar, showcasing user research, mobile app designs, web redesigns, and interactive design systems.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">SRIRAM.UX</a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#playground" class="nav-link">Design System</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle Navigation Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-glow-1"></div>
+    <div class="hero-content">
+      <div class="hero-subtitle">UI/UX Designer & Researcher</div>
+      <h1>Sriram Venkata <span class="gradient-text">Tharun Kumar</span></h1>
+      <p class="hero-desc">Designing experiences that connect, inspire, and solve real-world problems. I craft high-fidelity digital products by combining rigorous user research, wireframing, and interactive design systems.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          View Projects
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-wrapper">
+        <img src="assets/hero_visual.png" alt="Abstract Glassmorphic Art representing Design" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Process Section -->
+  <section id="process">
+    <div class="section-header">
+      <h2>How I Work</h2>
+      <p>A user-centered design approach based on the Double Diamond model to move from ambiguity to high-fidelity solutions.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-step">01</div>
+        <div class="process-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </div>
+        <h3>Discover</h3>
+        <p>Conducting market research, user interviews, surveys, and analyzing competitor landscapes to build a baseline understanding.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-step">02</div>
+        <div class="process-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+        </div>
+        <h3>Define</h3>
+        <p>Synthesizing findings into user personas, journey maps, and empathy diagrams to isolate core pain points and project scopes.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-step">03</div>
+        <div class="process-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
+        </div>
+        <h3>Develop</h3>
+        <p>Building information architectures, sketching layouts, creating digital wireframes, and building initial click-through prototypes.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-step">04</div>
+        <div class="process-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <h3>Deliver</h3>
+        <p>Fleshing out visual style systems, building responsive components, running usability tests, and providing clear spec sheets to devs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section id="projects">
+    <div class="section-header">
+      <h2>Selected Works</h2>
+      <p>Explore a collection of projects demonstrating visual aesthetics, functional wireframing, and accessibility.</p>
+    </div>
+    
+    <div class="portfolio-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-btn" data-filter="web">Web & SaaS</button>
+      <button class="filter-btn" data-filter="impact">Social Impact & Access</button>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1: Spotify Social -->
+      <div class="project-card" data-category="web">
+        <div class="project-img-container">
+          <img src="assets/spotify_redesign.png" alt="Spotify Social Redesign mockup" class="project-img">
+          <div class="project-overlay">
+            <span class="project-category">Desktop Redesign</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Spotify Social Listening</h3>
+          <p>Redesigning the Spotify desktop experience to introduce real-time group listening rooms and interactive collaborative playlist queues.</p>
+          <div class="project-tags">
+            <span class="tag">UX Research</span>
+            <span class="tag">UI Design</span>
+            <span class="tag">Interactive Prototype</span>
+          </div>
+          <a href="#" class="project-link" data-modal="modal-spotify">
+            Read Case Study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: Zenith Wellness -->
+      <div class="project-card" data-category="mobile">
+        <div class="project-img-container">
+          <img src="assets/zenith_app.png" alt="Zenith Mobile App Mockup" class="project-img">
+          <div class="project-overlay">
+            <span class="project-category">Mobile App Design</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Zenith Wellbeing</h3>
+          <p>A mental well-being companion focusing on daily mood tracking and cognitive behavioral therapy (CBT) reflection logs.</p>
+          <div class="project-tags">
+            <span class="tag">Product Design</span>
+            <span class="tag">Behavioral Science</span>
+            <span class="tag">Figma</span>
+          </div>
+          <a href="#" class="project-link" data-modal="modal-zenith">
+            Read Case Study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3: Apex SaaS -->
+      <div class="project-card" data-category="web">
+        <div class="project-img-container">
+          <img src="assets/apex_analytics.png" alt="Apex SaaS Website mockup" class="project-img">
+          <div class="project-overlay">
+            <span class="project-category">Web & Dashboard</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Apex Analytics Dashboard</h3>
+          <p>A complete design system and web console mockup supporting rich multi-dimensional analytics for digital marketing campaigns.</p>
+          <div class="project-tags">
+            <span class="tag">Design System</span>
+            <span class="tag">Data Visualization</span>
+            <span class="tag">SaaS Design</span>
+          </div>
+          <a href="#" class="project-link" data-modal="modal-apex">
+            Read Case Study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 4: HearMe App -->
+      <div class="project-card" data-category="impact">
+        <div class="project-img-container">
+          <img src="assets/hearme_app.png" alt="HearMe Mobile App Design" class="project-img">
+          <div class="project-overlay">
+            <span class="project-category">Accessibility</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>HearMe: Sound to Visuals</h3>
+          <p>An inclusive mobile app design supporting deaf and hard-of-hearing users by turning environmental audio into color-coded waveforms.</p>
+          <div class="project-tags">
+            <span class="tag">Inclusive Design</span>
+            <span class="tag">Voice UI / Sound</span>
+            <span class="tag">WCAG 2.1</span>
+          </div>
+          <a href="#" class="project-link" data-modal="modal-hearme">
+            Read Case Study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 5: EcoQuest App -->
+      <div class="project-card" data-category="impact">
+        <div class="project-img-container">
+          <img src="assets/ecoquest_app.png" alt="EcoQuest App Mockup" class="project-img">
+          <div class="project-overlay">
+            <span class="project-category">Social Impact</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>EcoQuest Sustainability</h3>
+          <p>Gamifying urban environmental sustainability tasks. Users plant digital trees that reflect real-world community cleanup efforts.</p>
+          <div class="project-tags">
+            <span class="tag">Gamification</span>
+            <span class="tag">Mobile Design</span>
+            <span class="tag">UX Psychology</span>
+          </div>
+          <a href="#" class="project-link" data-modal="modal-ecoquest">
+            Read Case Study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Design System Section -->
+  <section id="playground">
+    <div class="section-header">
+      <h2>Interactive Design System</h2>
+      <p>UX is about consistency. Play with the dynamic controllers below to adjust theme colors, styling components, and typography tokens live.</p>
+    </div>
+    
+    <div class="design-system-container">
+      <div class="system-details">
+        <h3>Theme Control Playground</h3>
+        <p>A design system is the single source of truth. Try moving the sliders to see how modifying Hue parameters impacts page components instantly.</p>
+        
+        <div class="color-palette">
+          <div class="color-swatch">
+            <div class="swatch-circle primary"></div>
+            <span class="swatch-name">Primary</span>
+          </div>
+          <div class="color-swatch">
+            <div class="swatch-circle secondary"></div>
+            <span class="swatch-name">Secondary</span>
+          </div>
+          <div class="color-swatch">
+            <div class="swatch-circle accent"></div>
+            <span class="swatch-name">Accent</span>
+          </div>
+          <div class="color-swatch">
+            <div class="swatch-circle bg"></div>
+            <span class="swatch-name">Canvas</span>
+          </div>
+        </div>
+
+        <div class="playground-controls">
+          <div class="control-group">
+            <label class="control-label" for="hue-range">Theme Accent Hue: <span id="hue-val">239</span>°</label>
+            <input type="range" id="hue-range" class="hue-slider" min="0" max="360" value="239">
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="font-range">Typography Base Size: <span id="font-val">16</span>px</label>
+            <input type="range" id="font-range" class="font-size-slider" min="14" max="20" value="16">
+          </div>
+        </div>
+      </div>
+
+      <div class="system-playground">
+        <div class="playground-header">
+          <span>Component Playground</span>
+          <span class="tag">Interactive UI</span>
+        </div>
+        
+        <div class="interactive-preview">
+          <div class="preview-text" id="preview-text">
+            <h4 style="font-family: var(--font-heading); margin-bottom: 5px;">Responsive Heading</h4>
+            <p style="color: var(--text-secondary); font-size: 0.9em;">Adjust sliders to modify styles dynamically.</p>
+          </div>
+          
+          <div style="display: flex; gap: 10px;">
+            <button class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;" onclick="alert('Primary action clicked!')">Primary Action</button>
+            <button class="btn btn-secondary" style="padding: 8px 18px; font-size: 0.85rem;" onclick="alert('Ghost action clicked!')">Ghost Action</button>
+          </div>
+
+          <div style="width: 100%; display: flex; flex-direction: column; gap: 5px;">
+            <label style="font-size: 0.75rem; color: var(--text-muted);">Playground Text Input</label>
+            <input type="text" placeholder="Type here..." class="form-input" style="padding: 8px 12px; font-size: 0.85rem;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Tools Section -->
+  <section id="skills">
+    <div class="section-header">
+      <h2>Skills & Tools</h2>
+      <p>Combining design methodologies with industry-standard tooling to execute end-to-end user experiences.</p>
+    </div>
+    
+    <div class="skills-grid">
+      <!-- Design Disciplines -->
+      <div class="skill-category-container">
+        <div class="skill-card">
+          <h3>Design Disciplines</h3>
+          
+          <div class="progress-bar-wrapper">
+            <div class="progress-info">
+              <span>User Research & Synthesis</span>
+              <span>90%</span>
+            </div>
+            <div class="progress-bg">
+              <div class="progress-fill" data-progress="90%"></div>
+            </div>
+          </div>
+
+          <div class="progress-bar-wrapper">
+            <div class="progress-info">
+              <span>Wireframing & Prototyping</span>
+              <span>95%</span>
+            </div>
+            <div class="progress-bg">
+              <div class="progress-fill" data-progress="95%"></div>
+            </div>
+          </div>
+
+          <div class="progress-bar-wrapper">
+            <div class="progress-info">
+              <span>Visual Design & Systems</span>
+              <span>85%</span>
+            </div>
+            <div class="progress-bg">
+              <div class="progress-fill" data-progress="85%"></div>
+            </div>
+          </div>
+
+          <div class="progress-bar-wrapper">
+            <div class="progress-info">
+              <span>Interaction & Micro-Interactions</span>
+              <span>80%</span>
+            </div>
+            <div class="progress-bg">
+              <div class="progress-fill" data-progress="80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="tools-grid">
+        <div class="tool-badge">
+          <div class="tool-icon">Fi</div>
+          <div class="tool-name">Figma</div>
+        </div>
+        <div class="tool-badge">
+          <div class="tool-icon">Sk</div>
+          <div class="tool-name">Sketch</div>
+        </div>
+        <div class="tool-badge">
+          <div class="tool-icon">Xd</div>
+          <div class="tool-name">Adobe XD</div>
+        </div>
+        <div class="tool-badge">
+          <div class="tool-icon">Ps</div>
+          <div class="tool-name">Photoshop</div>
+        </div>
+        <div class="tool-badge">
+          <div class="tool-icon">Ai</div>
+          <div class="tool-name">Illustrator</div>
+        </div>
+        <div class="tool-badge">
+          <div class="tool-icon">Iv</div>
+          <div class="tool-name">InVision</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-header">
+      <h2>Let's Collaborate</h2>
+      <p>Have a project in mind, want to talk design philosophy, or just connect? Drop me a message.</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Contact Details</h3>
+        <p>I am currently open to full-time opportunities, freelance partnerships, and collaborative research projects.</p>
+        
+        <div class="contact-details">
+          <a href="mailto:sriramtharun19@gmail.com" class="contact-item">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="meta-value">sriramtharun19@gmail.com</div>
+          </a>
+          
+          <a href="tel:9100650600" class="contact-item">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="meta-value">+91 9100650600</div>
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/Tharun19Kumar" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sriram-venkata-tharun-kumar" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="form-name">Name</label>
+            <input type="text" id="form-name" class="form-input" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="form-email">Email</label>
+            <input type="email" id="form-email" class="form-input" required placeholder="john@example.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="form-subject">Subject</label>
+          <input type="text" id="form-subject" class="form-input" required placeholder="Project Proposal">
+        </div>
+        <div class="form-group">
+          <label for="form-message">Message</label>
+          <textarea id="form-message" class="form-input" required placeholder="Describe your project goals..."></textarea>
+        </div>
+        <div class="form-status" id="form-status"></div>
+        <button type="submit" class="btn btn-primary" style="justify-content: center; align-self: flex-start;">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= CASE STUDY MODALS ================= -->
+
+  <!-- Modal 1: Spotify Social -->
+  <div class="modal-overlay" id="modal-spotify">
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close Case Study">&times;</button>
+      <div class="modal-hero">
+        <img src="assets/spotify_redesign.png" alt="Spotify Redesign Banner" class="modal-hero-img">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-header-info">
+          <h2>Spotify Social listening</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="case-study-grid">
+          <div>
+            <div class="case-study-section">
+              <h4>Overview</h4>
+              <p>During the pandemic, listening to music became an isolated activity. This redesign adds "Listening Rooms" into the desktop dashboard, letting friends stream playlists in sync, request tracks, and talk with real-time text/voice channels inside Spotify.</p>
+            </div>
+            
+            <div class="case-study-section">
+              <h4>User Research & Personas</h4>
+              <p>We surveyed 45 users aged 18–30. Key findings indicated that 78% wanted shared audio spaces without using third-party Discord bots or screen sharing.</p>
+              
+              <div class="persona-card">
+                <div class="persona-avatar">🎧</div>
+                <div class="persona-info">
+                  <h5>Alex, 22 | College Student</h5>
+                  <p>"I want to study together with friends online, sharing low-fi chill beats without toggling between multiple chat apps."</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Wireframes & Architecture</h4>
+              <p>We sketched several layouts to test adding the side panel without cluttering the main navigation. The modular panel fits cleanly on the right column.</p>
+              
+              <div class="wireframe-grid">
+                <div class="wireframe-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+                  <span>Sidebar Navigation</span>
+                </div>
+                <div class="wireframe-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M21 12H3"></path></svg>
+                  <span>Main Center Panel</span>
+                </div>
+                <div class="wireframe-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                  <span>[NEW] Friend Rooms</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Usability Outcomes</h4>
+              <p>Tested prototype with 5 users. A 92% task completion score was achieved. Tweaks made include simplifying co-listening host controls to prevent channel overrides.</p>
+            </div>
+          </div>
+          
+          <div class="case-study-meta">
+            <div class="meta-item">
+              <div class="meta-label">Role</div>
+              <div class="meta-value">Lead UI/UX Designer</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Duration</div>
+              <div class="meta-value">4 Weeks (Jan 2026)</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Methods</div>
+              <div class="meta-value">User Interviews, Hotjar Analysis, Figma Prototyping</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Goal</div>
+              <div class="meta-value">Increase user retention rate and community engagement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Zenith Wellness -->
+  <div class="modal-overlay" id="modal-zenith">
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close Case Study">&times;</button>
+      <div class="modal-hero">
+        <img src="assets/zenith_app.png" alt="Zenith App Banner" class="modal-hero-img">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-header-info">
+          <h2>Zenith Wellbeing</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="case-study-grid">
+          <div>
+            <div class="case-study-section">
+              <h4>Overview</h4>
+              <p>Zenith is a premium mobile app designed to help users track emotional trigger patterns and form sustainable daily habit loops. It simplifies tracking by replacing open text inputs with visual color mood wheels and fast gesture logs.</p>
+            </div>
+            
+            <div class="case-study-section">
+              <h4>The Challenge</h4>
+              <p>Many habit trackers are abandoned quickly. Cognitive friction during check-in is the leading factor. Zenith reduces mood selection down to one sliding swipe.</p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>User Persona</h4>
+              <div class="persona-card">
+                <div class="persona-avatar">🌿</div>
+                <div class="persona-info">
+                  <h5>Meera, 28 | Software Developer</h5>
+                  <p>"I experience work burnout. I need a tracking app that is quick to fill out and doesn't feel like another chore."</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Interactive Prototyping</h4>
+              <p>We built interactive micro-interactions in Figma using nested smart animations to simulate a fluid dial dialer widget, creating a tactile satisfaction during logs.</p>
+            </div>
+          </div>
+          
+          <div class="case-study-meta">
+            <div class="meta-item">
+              <div class="meta-label">Role</div>
+              <div class="meta-value">Product Designer</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Duration</div>
+              <div class="meta-value">6 Weeks (March 2026)</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Tools</div>
+              <div class="meta-value">Figma, After Effects, Principle</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Core Principle</div>
+              <div class="meta-value">Calm UI & Minimal Friction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Apex Dashboard -->
+  <div class="modal-overlay" id="modal-apex">
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close Case Study">&times;</button>
+      <div class="modal-hero">
+        <img src="assets/apex_analytics.png" alt="Apex Dashboard Banner" class="modal-hero-img">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-header-info">
+          <h2>Apex Analytics</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="case-study-grid">
+          <div>
+            <div class="case-study-section">
+              <h4>Overview</h4>
+              <p>Apex is a web-based SaaS dashboard that visualizes high-frequency analytics for digital marketing teams. It translates complex tables of numbers into digestible cards, trend channels, and customizable widgets.</p>
+            </div>
+            
+            <div class="case-study-section">
+              <h4>Design System & Token Architecture</h4>
+              <p>To support modular dashboard widgets, we established a strict grid system and structured style guide detailing typography variables, status color tokens, and elevation levels.</p>
+              
+              <div class="wireframe-grid">
+                <div class="wireframe-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="M4.93 4.93l1.41 1.41"></path><path d="M17.66 17.66l1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="M6.34 17.66l-1.41 1.41"></path><path d="M19.07 4.93l-1.41 1.41"></path></svg>
+                  <span>Branding Tokens</span>
+                </div>
+                <div class="wireframe-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+                  <span>Dynamic Grid Cards</span>
+                </div>
+                <div class="wireframe-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  <span>Date Selectors</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Visual Hierarchy & Contrast</h4>
+              <p>We designed the dashboard in a high-contrast dark theme, emphasizing data focal points with neon green (positive trends) and soft red (downward indicators) to lower user scan fatigue.</p>
+            </div>
+          </div>
+          
+          <div class="case-study-meta">
+            <div class="meta-item">
+              <div class="meta-label">Role</div>
+              <div class="meta-value">UI Designer & System Architect</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Duration</div>
+              <div class="meta-value">8 Weeks (Feb 2026)</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Deliverable</div>
+              <div class="meta-value">Figma Library, Tokens JSON</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Key Metric</div>
+              <div class="meta-value">Reduced widget loading configuration time by 40%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: HearMe Accessibility -->
+  <div class="modal-overlay" id="modal-hearme">
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close Case Study">&times;</button>
+      <div class="modal-hero">
+        <img src="assets/hearme_app.png" alt="HearMe Banner" class="modal-hero-img">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-header-info">
+          <h2>HearMe: Inclusive Audio</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="case-study-grid">
+          <div>
+            <div class="case-study-section">
+              <h4>Overview</h4>
+              <p>HearMe is a concept application aimed at visualising sounds in the environment to support deaf and hard-of-hearing users in active environments (e.g., crossing streets, home security alerts). The app converts background noises into dynamic wave charts colored by sound origin type.</p>
+            </div>
+            
+            <div class="case-study-section">
+              <h4>Accessibility First (WCAG 2.1 AAA)</h4>
+              <p>All colors were tailored to achieve contrast ratios over 7:1. Buttons incorporate distinct shapes as well as color indicators to ensure clarity for red-green colorblind users.</p>
+              
+              <div class="persona-card">
+                <div class="persona-avatar">👁️</div>
+                <div class="persona-info">
+                  <h5>Rohan, 35 | Deaf Architect</h5>
+                  <p>"I work in loud build sites. Having visual vibrations or colors flash when a machine siren starts behind me is crucial for safety."</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Testing with Haptic Feedback</h4>
+              <p>We integrated visual flash alerts alongside customized haptic rhythm patterns. High-impact alerts (sirens, car horns) trigger long vibration pulses, while ambient alerts (conversations) use soft double taps.</p>
+            </div>
+          </div>
+          
+          <div class="case-study-meta">
+            <div class="meta-item">
+              <div class="meta-label">Role</div>
+              <div class="meta-value">Accessibility Specialist & Researcher</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Standards</div>
+              <div class="meta-value">WCAG 2.1 AAA Compliance</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Tools</div>
+              <div class="meta-value">Adobe XD, Stark Accessibility Plugin</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Target Audience</div>
+              <div class="meta-value">Deaf and Hard of Hearing Users</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: EcoQuest App -->
+  <div class="modal-overlay" id="modal-ecoquest">
+    <div class="modal-content">
+      <button class="modal-close-btn" aria-label="Close Case Study">&times;</button>
+      <div class="modal-hero">
+        <img src="assets/ecoquest_app.png" alt="EcoQuest Banner" class="modal-hero-img">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-header-info">
+          <h2>EcoQuest Sustainability</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="case-study-grid">
+          <div>
+            <div class="case-study-section">
+              <h4>Overview</h4>
+              <p>EcoQuest addresses the challenge of urban environmental impact. By using game mechanisms (xp loops, community leaderboards, virtual garden growth), the app encourages citizens to carry out local trash cleanups, tree-planting, and recycling tasks in the real world.</p>
+            </div>
+            
+            <div class="case-study-section">
+              <h4>Gamification Psychology</h4>
+              <p>Using the Octalysis Framework, we balanced external motivators (XP badges) with internal triggers (social collaboration and owning a unique virtual green island avatar).</p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>User Journey Mapping</h4>
+              <p>We designed the dashboard flow so that logged tasks can be verified by uploading a quick photo, feeding directly into the visual growth of the user's personal virtual ecosystem.</p>
+            </div>
+          </div>
+          
+          <div class="case-study-meta">
+            <div class="meta-item">
+              <div class="meta-label">Role</div>
+              <div class="meta-value">Interaction Designer</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Duration</div>
+              <div class="meta-value">5 Weeks (May 2026)</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Frameworks</div>
+              <div class="meta-value">Octalysis Gamification Framework</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Social Impact</div>
+              <div class="meta-value">Encourage eco-friendly habits in urban spaces</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer style="padding: 40px 20px; text-align: center; border-top: 1px solid var(--card-border); background: var(--bg-color);">
+    <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 Sriram Venkata Tharun Kumar. Handcoded with care using HTML, CSS, and JS.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
